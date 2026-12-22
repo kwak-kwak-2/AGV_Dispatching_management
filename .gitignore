@@ -33,3 +33,8 @@ Thumbs.db
 _archive/
 *CV*.pdf
 *포트폴리오*.pdf
+
+# Extra hygiene (keep small reproducible benchmark CSVs)
+*.xlsx
+*.lp
+experiments/**/tmp_*.csv
