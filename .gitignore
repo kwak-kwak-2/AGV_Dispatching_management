@@ -1,0 +1,35 @@
+# Build artifacts
+bin/
+build/
+*.exe
+*.o
+*.obj
+*.out
+*.pdb
+
+# Logs & temporary outputs
+logs/
+*.log
+scratch/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Environment & secrets
+.env
+*.pem
+*.key
+
+# Local archives & PII (never commit)
+_archive/
+*CV*.pdf
+*포트폴리오*.pdf
